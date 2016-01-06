@@ -13,3 +13,5 @@ test/standalone/db/*.sqlite3-journal
 test/standalone/log/*.log
 test/standalone/tmp/
 test/standalone/.sass-cache
+config.bat
+node_modules
